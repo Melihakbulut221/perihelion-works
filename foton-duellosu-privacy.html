@@ -62,7 +62,7 @@
 <article lang="tr" id="turkce" aria-labelledby="policy-tr">
   <div class="name">FOTON DÜELLOSU</div>
   <h1 id="policy-tr">Gizlilik politikası</h1>
-  <p class="meta">Perihelion Works · <time datetime="2026-12-19">19 Aralık 2026</time><br>Android · Sürüm 1.7.0 ve önceki sürümler · <code>games.foton.duello</code></p>
+  <p class="meta">Perihelion Works · <time datetime="2026-12-20">20 Aralık 2026</time><br>Android · Sürüm 1.8.0 ve önceki sürümler · <code>games.foton.duello</code></p>
 
   <p class="lead">Foton Düellosu’nu hesap açmadan oynayabilirsin. Sanal odada tek başına oynamak için kamera, konum veya başka bir telefon gerekmez. Çok oyunculu bir odaya girdiğinde telefonlar yerel ağ üzerinden oyun verilerini paylaşır. Gerçek oda modunda Google’ın ARCore hizmeti de çalışır.</p>
   <p>Perihelion Works bu oyunu İngilizce <span lang="en">Photon Duel</span> adıyla da sunar. Aşağıdaki açıklamalar kullandığın sürümdeki özellikler için geçerlidir. Oyun reklam göstermez, reklam kimliğini kullanmaz ve oyun verilerini Perihelion Works sunucularına göndermez.</p>
@@ -73,7 +73,7 @@
   <p>Oyun kamera görüntülerini, kişi tespit sonuçlarını ve ham derinlik haritalarını telefonda işler. Bunları dosyaya kaydetmez veya diğer oyunculara göndermez. Mikrofon izni istemez.</p>
 
   <h2>Google’ın artırılmış gerçeklik hizmeti</h2>
-  <p>1.7.0’daki gerçek oda özelliği, Google’ın sunduğu AR için Google Play Hizmetleri’ni (ARCore) kullanır. Bu özelliğin kullanımı güncel <a href="https://policies.google.com/terms?hl=tr">Google Hizmet Şartları</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> kapsamındadır. ARCore kullanmak istemiyorsan sanal odayı seçebilirsin.</p>
+  <p>1.7.0 ve 1.8.0’daki gerçek oda özelliği, Google’ın sunduğu AR için Google Play Hizmetleri’ni (ARCore) kullanır. Bu özelliğin kullanımı güncel <a href="https://policies.google.com/terms?hl=tr">Google Hizmet Şartları</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> kapsamındadır. ARCore kullanmak istemiyorsan sanal odayı seçebilirsin.</p>
   <p>ARCore çalışırken Google, oturumun açıksa Google hesabının kimliğini, aksi halde cihaza özgü kimlikleri toplar. Ayrıca ARCore işlevlerinin kullanımını ve kare hızı, yükleme süresi, gecikme, pil durumu gibi performans ve tanılama verilerini toplar. Bu veriler hizmetin çalışmasını değerlendirmek, sorunları teşhis etmek ve artırılmış gerçeklik deneyimini geliştirmek için Google tarafından saklanır. ARCore kullanımı sırasında bu toplama zorunludur. Google Play Store ile sunulan destekli cihazlarda bu veriler Google’a HTTPS ile iletilir.</p>
   <p>Oyun ARCore’un Geospatial veya Cloud Anchors özelliklerini kullanmaz. Google’ın saklama ve silme uygulamaları için <a href="https://developers.google.com/ar/develop/play-safety-label?hl=tr">ARCore veri açıklamasını</a> ve <a href="https://policies.google.com/technologies/retention?hl=tr">Google’ın veri saklama politikasını</a> inceleyebilirsin.</p>
 
@@ -82,8 +82,10 @@
   <p>Gerçek odada ise diğer oyuncular, ortak zemin işaretlerine göre nerede durduğunu oyun içinde görebilir. Oyun bu amaçla oda içindeki hassas konumunu ve yönünü maç sırasında bağlı telefonlara iletir. Bir oyuncu bu bilgileri kullanarak aynı odada seni bulabilir.</p>
 
   <h2>Çok oyunculu oyunda diğer telefonlara ne gider?</h2>
-  <p class="caution"><strong>Yerel ağdaki oyun trafiği şifrelenmez.</strong> Oda kodu telefonları eşleştirir. Ağa erişimi olan biri trafiği okuyabilir. Yalnızca güvendiğin bir Wi-Fi ağı veya kişisel erişim noktası kullan. Kodu sadece birlikte oynayacağın kişilere ver. Özel alanları plana ekleme.</p>
-  <p>Oda açtığında veya katıldığında oyun ağ durumunu kontrol eder. Telefonlar yerel IP adreslerini ve geçici altı haneli kodu kullanarak bağlanır. İki kişilik düelloda oyun modu, hazır olma durumu, başlangıç, isabet, enerji, süre, duraklama ve sonuç bilgileri iletilir.</p>
+  <p><strong>1.8.0 sürümünde Düello ve Ev Savaşı trafiği TLS 1.3 ile şifrelenir.</strong> Her konuk ile odayı açan telefon arasında ayrı bir bağlantı kurulur. Ev sahibi oyun verilerini işler. Yerel ağdaki cihazların IP adresleri, bağlantı zamanı ve trafik miktarı ağda görülebilir.</p>
+  <p>Her odanın yeni bir anahtarı vardır. Davet QR kodu oyun türünü, yerel IP adresini ve oda anahtarını içerir. Kamerayı kullanarak QR kodunu telefonda okutabilir veya IP adresi ve anahtarı elle girebilirsin. Oyun tarama görüntülerini kaydetmez veya göndermez. Bağlanmadan önce katılımı sen onaylarsın. Oyun bağlantısında anahtarın kendisi ağdan gönderilmez.</p>
+  <p class="caution">Davet anahtarı bir kişinin kimliğini doğrulamaz. Anahtarı bilen biri odana katılabilir veya ev sahibi gibi davranabilir. Daveti yalnızca güvendiğin kişilerle paylaş. Başkası görürse odayı kapatıp yenisini aç. <strong>1.7.0 ve önceki sürümlerde yerel oyun trafiği şifrelenmez.</strong> Bu sürümlerde altı haneli kod kullanılır ve ağa erişimi olan biri trafiği okuyabilir. Eski sürümler 1.8.0 odalarına bağlanamaz. Güvenilir bir Wi-Fi ağı veya kişisel erişim noktası kullan. Özel alanları plana ekleme.</p>
+  <p>Oda açtığında veya katıldığında oyun ağ durumunu kontrol eder. İki kişilik düelloda oyun modu, hazır olma durumu, başlangıç, isabet, enerji, süre, duraklama ve sonuç bilgileri iletilir.</p>
   <p>Ev Savaşı’nda 2–8 telefon bağlanabilir. Odayı açan telefon, oda ölçülerini ve elle yerleştirilen duvar, masa ve koltuk gibi siperlerin konum ve boyutlarını lobide diğer telefonlara iletir. Her oyuncuya geçici bir numara atanır. Oyun sırasında telefonlar hareket, takip durumu, oda içindeki konum, bakış ve nişan yönü, nişan mesafesi, ateş etme, şarjör değiştirme, puan, oyuncu ve zombi durumlarını eşitler.</p>
   <p>Ev sahibi telefon oyunu yönetir. Canlı hareket verileri maç için bellekte işlenir. Oda planı aynı oturumda başka turlarda kullanılabilir. Ev Savaşı’ndan ana menüye çıktığında oyun planı bırakır. Kalıcı bir oda, bağlantı veya maç geçmişi oluşturmaz. Yerel ağdaki aktarımı durdurmak için odadan ayrılabilirsin.</p>
 
@@ -93,14 +95,14 @@
   <p><strong>PDF kaydet</strong> seçeneği, basılı hedefin bir kopyasını seçtiğin klasöre kaydeder. PDF kamera görüntüsü veya oyun verisi içermez. Kopyayı seçtiğin klasörden ya da bulut hizmetinden ayrıca silebilirsin.</p>
 
   <h2>Destek ve gizlilik talepleri</h2>
-  <p>Perihelion Works’e <a href="mailto:melihakbulut92@gmail.com">melihakbulut92@gmail.com</a> adresinden ulaşabilirsin. E-posta gönderdiğinde adresini ve iletindeki bilgileri talebini yanıtlamak için kullanırız. Destek yazışmalarının silinmesini aynı adresten isteyebilirsin. Oda kodunu, konumunu, oda planını veya kişilerin görüntülerini gönderme. Telefonundaki oyun kayıtlarına uzaktan erişemeyiz.</p>
+  <p>Perihelion Works’e <a href="mailto:melihakbulut92@gmail.com">melihakbulut92@gmail.com</a> adresinden ulaşabilirsin. E-posta gönderdiğinde adresini ve iletindeki bilgileri talebini yanıtlamak için kullanırız. Destek yazışmalarının silinmesini aynı adresten isteyebilirsin. Davet QR kodunu, oda anahtarını, konumunu, oda planını veya kişilerin görüntülerini gönderme. Telefonundaki oyun kayıtlarına uzaktan erişemeyiz.</p>
   <a class="return" href="#top">Başa dön ↑</a>
 </article>
 
 <article lang="en" id="english" aria-labelledby="policy-en">
   <div class="name">PHOTON DUEL</div>
   <h2 id="policy-en">Privacy policy</h2>
-  <p class="meta">Perihelion Works · <time datetime="2026-12-19">19 December 2026</time><br>Android · Version 1.7.0 and earlier · <code>games.foton.duello</code></p>
+  <p class="meta">Perihelion Works · <time datetime="2026-12-20">20 December 2026</time><br>Android · Version 1.8.0 and earlier · <code>games.foton.duello</code></p>
 
   <p class="lead">You can play Photon Duel without an account. Solo play in a virtual room needs no camera, location access or second phone. When you join a multiplayer room, phones exchange game data over the local network. Real-room play also uses Google’s ARCore service.</p>
   <p>Perihelion Works also offers this game under its Turkish name, <span lang="tr">Foton Düellosu</span>. This policy applies to the features available in your version. The game has no ads, does not use the advertising ID and does not send gameplay data to Perihelion Works servers.</p>
@@ -111,7 +113,7 @@
   <p>The game processes camera images, person detection results and raw depth maps on the phone. It does not save them to files or send them to other players. It does not request microphone access.</p>
 
   <h3>Google’s augmented reality service</h3>
-  <p>Real-room mode in version 1.7.0 includes Google Play Services for AR (ARCore), provided by Google. Use of this feature is subject to the current <a href="https://policies.google.com/terms?hl=en">Google Terms of Service</a> and <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>. You can choose a virtual room to play without ARCore.</p>
+  <p>Real-room mode in versions 1.7.0 and 1.8.0 includes Google Play Services for AR (ARCore), provided by Google. Use of this feature is subject to the current <a href="https://policies.google.com/terms?hl=en">Google Terms of Service</a> and <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>. You can choose a virtual room to play without ARCore.</p>
   <p>When ARCore runs, Google collects your Google account identifier if you are signed in or device-specific identifiers if you are signed out. It also collects ARCore API activity, performance data and diagnostics such as frame rate, loading time, latency and battery status. Google stores this information to measure usage, diagnose problems and improve augmented reality. This collection is required when using ARCore. On supported devices that shipped with the Google Play Store, ARCore sends these data to Google over HTTPS.</p>
   <p>The game does not use ARCore Geospatial or Cloud Anchors. Learn more about <a href="https://developers.google.com/ar/develop/play-safety-label?hl=en">data collected by ARCore</a> and <a href="https://policies.google.com/technologies/retention?hl=en">how Google retains and deletes data</a>.</p>
 
@@ -120,8 +122,10 @@
   <p>In a real room, other players can see where you stand relative to the shared floor markers. The game sends your precise position within the room and orientation to connected phones during play. Someone in the same room could use this information to find you.</p>
 
   <h3>What other phones receive in multiplayer</h3>
-  <p class="caution"><strong>Local game traffic is unencrypted.</strong> The room code pairs phones. Someone with access to the network may be able to read the traffic. Use a trusted Wi-Fi network or personal hotspot. Give the code only to the people you intend to play with. Leave private areas out of the room plan.</p>
-  <p>When you host or join a room, the game checks network status. Phones connect using local IP addresses and a temporary six-digit code. A two-player duel exchanges the mode, readiness, start signal, hits, energy, time, pauses and result.</p>
+  <p><strong>Version 1.8.0 encrypts local traffic in Duel and Home Arena with TLS 1.3.</strong> Each guest connects separately to the host phone. The host processes game data. Local IP addresses, connection timing and traffic volume may be visible on the network.</p>
+  <p>Each new room gets a fresh key. The invitation QR code contains the game mode, local IP address and room key. Scan it on your phone or enter the address and key manually. The game does not save or send camera images from the scan. You confirm before joining. The game connection does not transmit the key itself over the network.</p>
+  <p class="caution">The invitation key does not verify a person’s identity. Anyone who knows it may join or pose as the host. Only share it with trusted players. Close the room and create a new one if someone else sees it. <strong>Local game traffic in version 1.7.0 and earlier is unencrypted.</strong> Those versions use six-digit codes and someone on the network may be able to read the traffic. Older versions cannot join rooms in 1.8.0. Use a trusted Wi-Fi network or personal hotspot. Leave private areas out of the room plan.</p>
+  <p>When you host or join a room, the game checks network status. A two-player duel exchanges the mode, readiness, start signal, hits, energy, time, pauses and result.</p>
   <p>Home Arena connects 2–8 phones. In the lobby the host sends the room dimensions and the positions and sizes of manually placed cover such as walls, tables and sofas. Each player gets a temporary number. During play the phones synchronise movement, tracking status, position within the room, viewing direction, aim direction and distance, firing, reloads, scores, player status and zombie activity.</p>
   <p>The host phone runs the game. Live motion data is processed in memory for the match. Players can reuse the room plan for several rounds during a session. The game clears the plan when you leave Home Arena for the main menu. It does not keep a persistent room, connection or match history. Leave the room to stop local transfers.</p>
 
@@ -131,7 +135,7 @@
   <p><strong>Save PDF</strong> makes a copy of the printable target in a folder you choose. It contains no camera images or gameplay data. Delete it separately from the folder or cloud service you selected.</p>
 
   <h3>Support and privacy requests</h3>
-  <p>Contact Perihelion Works at <a href="mailto:melihakbulut92@gmail.com">melihakbulut92@gmail.com</a>. If you email us, we use your address and message to respond. You can request deletion of support correspondence at the same address. Leave out room codes, location, room plans and images of people. We cannot remotely access the game records on your phone.</p>
+  <p>Contact Perihelion Works at <a href="mailto:melihakbulut92@gmail.com">melihakbulut92@gmail.com</a>. If you email us, we use your address and message to respond. You can request deletion of support correspondence at the same address. Leave out invitation QR codes, room keys, location, room plans and images of people. We cannot remotely access the game records on your phone.</p>
   <a class="return" href="#top">Back to top ↑</a>
 </article>
 </main>
